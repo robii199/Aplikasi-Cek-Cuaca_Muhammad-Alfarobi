@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berita</title>
+  <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+  <nav>
+    <ul class="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="cek_cuaca.html">Cek Cuaca</a></li>
+      <li><a href="tentang_saya.html">Tentang Saya</a></li>
+      <li><a href="bantuan.html">Bantuan</a></li>
+      <li><a href="berita.html" class="active">Berita</a></li>
+    </ul>
+  </nav>
+
+  <main class="home-center">
+    <section class="berita">
+      <h2>Pencarian Berita Cuaca</h2>
+      <p>Masukkan kata kunci untuk mencari berita cuaca terkini:</p>
+
+      <form class="form-berita">
+        <input type="text" id="keyword" placeholder="Example: rain, temperature, storm..." />
+        <button type="button" id="cari">Cari Berita</button>
+      </form>
+
+      <div id="hasil-berita">
+        <p>Belum ada hasil pencarian.</p>
+      </div>
+    </section>
+  </main>
+
+    <script src="berita.js">
+    </script>
+</body>
+</html>
